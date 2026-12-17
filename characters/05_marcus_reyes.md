@@ -1,6 +1,5 @@
 # Marcus Reyes, asleep on the back bench
 
-> **v0.4 rewrite.** Marcus used to be Theo's dad (S3). He is now a homeless man who sleeps through the whole ride. S3 (Theo) and S7 (Dev) are cut; the old profiles are in `_cut/`.
 > **Design intent:** Marcus is not a puzzle and not a story to "solve". He's the one person on the bus you can't talk to, can't read, and can't get to look up. Everything you can do for him is small and quiet, and he never finds out. He is never played for laughs.
 
 ## 1. At a Glance
@@ -150,12 +149,12 @@ None. He's asleep.
 | Biscuit | Goes for his sandwich at 11:31:00, then hides under R3, at Marcus's feet. Warm spot. |
 | Ama | None. |
 | Lena | None. |
-| Zoe | **He's in her clip #1** (the "pov: saturday bus" pan, 11:24:30). The Rider can ask her to cut him before she posts. |
+| Zoe | **He's in her clip #1** (the "pov: saturday bus" pan, 11:24:30). At 11:38:30 she drafts a "deep" post about him; the Rider can ask her not to post it (before 11:43). |
 | Kenji | None. |
 | Priya | None. |
 | Sam | None. |
 | Hugo & Inès | None. |
-| Okafor | None. (She sits just in front of him, at 17B.) |
+| Okafor | A retired nurse at 17B, just in front of him. She counts his breathing at 11:33:30 ("Twelve. Good.") and nearly closes his window at 11:36, then doesn't ("Not my ward"). |
 | Rider | The other dead phone. |
 
 ## 13. Secrets & Easter Eggs

@@ -1,6 +1,6 @@
 # HEADS UP — Game Design Specification
 
-> Working title. Status: **Draft v0.4** (2026-12-15). It replaces v0.3. **v0.4 changes:** Theo (S3) and Dev (S7) are cut; Marcus is now a homeless man asleep on the rear bench all ride.
+> Working title. Status: **Draft v0.4** (2026-12-15). It replaces v0.3. **v0.4 changes:** Marcus is now a homeless man asleep on the rear bench all ride.
 > **[DECIDED]** marks your choices. **[PROPOSAL]** marks my ideas, which you can accept, change, or cut.
 > Open questions are in §20.
 
@@ -24,7 +24,7 @@
 | Looking | **First-person, look-only** (plus talking and handing things over). **[DECIDED]** |
 | Art | **Bright low-poly diorama.** **[DECIDED]** |
 | Setting | **Entirely inside one city bus.** **[DECIDED]** |
-| Cast (v0.4) | **Theo and Dev are cut** (stories S3 and S7). **Marcus Reyes is a homeless man asleep at R5 who never wakes.** Story IDs aren't reused. **[DECIDED]** |
+| Cast (v0.4) | **Marcus Reyes is a homeless man asleep at R5 who never wakes.** **[DECIDED]** |
 | Stories per ride (v0.4) | **Roughly one.** There's no cap, but a story's full ending needs its owner at **Ally**, and getting there takes so much time that a ride fits about one. Small helps for everyone else are still possible. **[DECIDED]** |
 | Endings (v0.4) | **Decided by whose story you completed**, then by where you got off. **[DECIDED]** |
 | Achievements (v0.4) | **One per ending**, shown as **???** until you've found it. **[DECIDED]** |
@@ -174,6 +174,7 @@ The ride has a deliberate **escalation curve**: mundane, then mildly off, then u
 
 A few events make **everyone** look up from their phones at once for a few seconds. These are **windows of opportunity**: people are briefly approachable, and phones are left **face up and unattended** on laps.
 - **11:22:10** Hard brake (a van cuts in). About 4 s.
+- **11:26:00** A goose chases Sam onto the bus at University and tries to follow him up the step. Tommy: "Card, please. …Not you." About 5 s.
 - **11:30:40** Biscuit escapes. About 15 s, plus laughter.
 - **11:36:00** Sudden rain hammers the roof. About 3 s.
 - **11:40:10** A rainbow over the river. Half the bus takes a photo, so it's heads up *with* phones up.
@@ -212,10 +213,11 @@ Each phone runs a **deterministic, authored phone timeline**: what app is open, 
 | **Feed** (a local social app, "Bayline") | Orange | Posts, including the anonymous **"Overheard on the 12"** account (§7, S9) |
 | **Video** | Purple | Mostly distraction. Some videos make people laugh, cry, or look up |
 | **Games** | Pink | Sam's daily word game (*Lexi Tiles*) |
+| **Glint** (photo sharing) | Magenta | Photos, likes, stories, and who has "Seen" them (Zoe) |
 | **Spark** (dating) | Red | Matches, chats |
 | **Translate** | Teal | What the tourists are trying to say, and you can use it to talk back (§7, S6) |
 | **Notes / Docs** | Yellow | Kenji's speech, lists, drafts |
-| **Photos / Camera** | Warm white | Old photos (Walter), videos recorded on the bus (Zoe) |
+| **Photos / Camera** | Warm white | Old photos (Walter), clips Zoe shoots on the bus for her Glint story |
 | **Laptop** | Cool white (larger and brighter than any phone) | Ruth only: code, terminals, notes |
 | **Lock screen** | Dim | Wallpaper (who they love), time, battery, **notification banners** |
 
@@ -240,7 +242,7 @@ In first-person, Focus on someone's phone to read it. **Readability** is calcula
 |---|---|
 | **Distance** | Small text needs ≤ 1.2 m. Big text, images, and colors can be read at ≤ 2.5 m. **Walter uses giant font** and can be read from 3 m. |
 | **Angle** | Readable within about 50° of the screen's facing direction. **Behind the shoulder is best.** From the front, you see only the back of the phone and its case (cases are clues too). |
-| **Privacy filter** | Okafor's phone has a privacy screen, readable only within about 15°, i.e. from **directly behind** her. |
+| **Privacy filter** | Okafor's phone has a privacy screen (her son fitted it after a scam call), readable only within about 15°, i.e. from **directly behind** her (the rear bench). |
 | **Sun glare** | The sun's direction changes as the bus turns. Glare washes screens out at certain headings (authored per stretch of route). Waiting for the bus to turn is a real tactic. |
 | **Brightness** | Screens dim after inactivity and then lock. Locked screens show only banners. |
 | **Phone tilt / movement** | People tilt, lift, and lower their phones; the timeline animates this. Typing hands cover part of the keyboard area, not the message. |
@@ -299,7 +301,6 @@ Character profiles define each phone's **authored battery curve** with exact tim
 - Spoken lines and **phone audio** (videos without earbuds, ringtones, voice notes, calls on speaker) are sound sources.
 - Bus noise masks speech, so listening is easier at stops.
 - Hearing ranges: Clear ≤ 1.8 m, Partial 1.8–4 m (gaps), Murmur 4–8 m, out of range beyond.
-- **Zoe's loud videos** (S8) raise the noise level for the whole back half of the bus, making everything harder to hear until she has earbuds.
 
 ### 5.7 Awkwardness
 
@@ -333,7 +334,8 @@ The Rider has a **separate Reputation with every passenger** (−100 to +100; ev
 - **Word of mouth:** Present passengers who witness something get 25% of that change. Ruth's posts about you move Reputation ±10 with everyone who reads the feed.
 - **UI:** no numbers. A hand-drawn face on each notebook **People** page, plus NPC body language.
 - **Ally is slow, on purpose. [DECIDED v0.4]** Nobody is capped, but Ally takes sustained time with one person: roughly **8–12 minutes** of the 33 before your stop, spent near them, listening and helping. **A story's full ending needs its owner (or both owners) at Ally.** By design, a ride has time for about one. A second Ally is possible only with near-perfect play, and that earns the rare **Heads Up** ending (§10).
-- **Below Ally** you can still give **small helps** (a battery warning, the name of a stop, a returned earbud). They earn partial postcards, not an ending.
+- **Helper exception [DECIDED v0.4]:** when a passenger helps *another* passenger's story at your suggestion (Lena pinning Ama's blazer or walking her to Kiln Lane), that needs only **Trusts you**, not Ally. Otherwise a helper route would cost a second Ally.
+- **Below Ally** you can still give **small helps** (a battery warning, the name of a stop, a returned cap). They earn partial postcards, not an ending.
 - Each character profile has its own Reputation tuning.
 
 ---
@@ -368,7 +370,7 @@ Each story begins **mundane**, a screen that looks like nothing, and becomes som
 - **Becomes:** at **11:24:20** a Mail banner arrives on her lock screen while she reaches for her water: *"Halberd & Finch: Change of plans! Interview now 11:50 at our Arts District studio, 14 Kiln Lane."* Her phone is on Do Not Disturb, so there's no sound. She swipes back to the video without reading it. Her battery dies at **11:38:10** (the video drains it).
 - **Tells:** isometric: her glow goes white for 3 s at 11:24:20. First-person: the banner (readable from 4A beside her or 5A behind her, for about 6 s; the screen is already dimmed by Low Power). Battery % on her status bar.
 - **Solutions:**
-  - **Tell her** before her phone dies (she checks and confirms) **or after** (she believes you only if you're honest, or if you also show her the address some other way: Lena is going to the same street, see §8.7).
+  - **Tell her** before her phone dies (she checks and confirms) **or after** (she believes you only if you're honest, or if you also show her the address some other way: Lena is going to the same street, see [Lena's profile](characters/08_lena_varga.md)).
   - **Give her a power-bank charge** and tell her to check her mail.
   - **Battery warning:** tell her her phone's about to die. She stops the video and checks her messages and mail, and finds the email herself at about 11:31. That's half credit: she knows, but she panics about the new address, and without someone to reassure her she nearly gets off at the wrong stop.
 - **Deadline:** she must get off at **Arts District (11:42:30)**, not Commerce Plaza.
@@ -383,16 +385,13 @@ Each story begins **mundane**, a screen that looks like nothing, and becomes som
 - **Deadline:** Molen Street, 11:38:00.
 - **Outcomes:** *"He bought two slices. Sent his granddaughter a photo of them. By himself."* / *(no help)* *"He rode to the end and back. He'll try again next year."*
 
-### S3. *(cut in v0.4)*
-Theo and the dying tablet. The old profiles are in [`characters/_cut/`](characters/_cut/).
-
 ### S4. The Closing Line (Kenji, 19)
 - **Starts as:** a student hunched over his Notes app (yellow glow). Typing, deleting, typing.
 - **Becomes:** you peek and it's a **speech** for the city council's open session at noon: saving the **Elm Street community garden** from being sold for parking. The whole speech is done **except the last line**. From 11:27 to 11:50 he types and deletes **14 different closing lines** (all authored; some funny, some great). He's also googling *"how to stop hands shaking public speaking"*.
-- **Also on the bus:** **Councilmember Diane Okafor** (boards at Central Station, 11:32), off duty in a sweatshirt. Her phone has a **privacy filter**. From **directly behind her** you can read her staff's texts: *"Item 7 (Elm St) — leaning toward selling unless someone gives them a reason not to."* and *"what DO you want to hear?"*, then her draft reply: *"A reason it matters to someone under 70."*
+- **Also on the bus:** **Diane Okafor**, 66, a retired nurse (boards at Central Station, 11:32) with **plot 14** at the garden, next to Kenji's late grandfather's. She's going to sit in the front row. Her tote says "ELM ST GROWERS 🌱 PLOT 14". From **directly behind her** (the rear bench; her phone has a **privacy filter**) you can read the garden group chat, and her Notes: she has secretly kept his grandfather's plot going since he died. Neither knows the other is on the bus.
 - **Solutions:**
   - **Help with the line:** watch his drafts and tell him which one was good. (Draft #6 at 11:34:40, which he deletes, is the best: *"A garden is the only place in this city where you can watch something grow on purpose."* You need to have read it.)
-  - **Introduce** Kenji and Okafor (*"I think you two are going to the same meeting"*). They talk for 2 stops. **Okafor's draft reply is exactly what his speech is missing.**
+  - **Introduce** Kenji and Okafor (*"I think you two are going to the same meeting"*). They talk for 2 stops. **Kenji's draft #4 asks "What would my grandfather say?" Diane knows:** *"You don't grow tomatoes for the tomatoes."*
 - **Deadline:** City Hall Annex, 11:51. That's after your stop; to introduce them you must act **between 11:32 and 11:48** or stay on.
 - **Outcomes:** *"The garden was saved. Draft #6 is painted on the gate."* / *"He gave the speech. The vote was postponed. There's still a chance."* / *"He ended with 'Um, so yeah.' It's parking now."*
 
@@ -400,7 +399,7 @@ Theo and the dying tablet. The old profiles are in [`characters/_cut/`](characte
 - **Starts as:** two strangers, both on their phones, red glow (Spark), 9 seats apart. Mundane.
 - **Becomes:** they're **chatting with each other on a dating app**, right now, without knowing the other is on the bus. Peek at both screens and the messages line up:
   - Sam (11:27): *"what are you up to today?"*
-  - Priya (11:27): *"on a bus. a teenager is playing goose videos at full volume"* (Zoe)
+  - Priya (11:27): *"on a bus. a goose just chased a man onto it"* (the man was Sam)
   - Sam (11:28): *"no way, me too 😂"*
   - Priya (11:31): *"wait now there's a dog loose"*
   - Sam (11:31): *"…hold on"*. Then both are Absorbed and nervous, unsure. They drop it ("ha, small city"). **Neither looks up.**
@@ -420,18 +419,16 @@ Theo and the dying tablet. The old profiles are in [`characters/_cut/`](characte
 - **Deadline:** Central Station, 11:32:50 (best) or Riverside Park, 11:35:30 (backup).
 - **Outcomes:** *"They made the ferry. Their favorite photo is the lighthouse."* / *"Taxi, sprint, ferry ramp, ninety seconds to spare."* / *"They saw a lot of Marlow Bay. Not the island."*
 
-### S7. *(cut in v0.4)*
-Dev and the delivery. The old profile is in [`characters/_cut/`](characters/_cut/).
-
-### S8. No Earbuds (Zoe, 15)
-- **Starts as:** a teenager watching loud videos on speaker in 12B (purple glow). **Mundane and annoying.** The whole back half winces.
+### S8. Seen (Zoe, 27)
+- **Starts as:** a grad student in 12B with earbuds in and a paperback on her knee, scrolling Glint (magenta glow). Totally ordinary.
 - **Becomes:**
-  - Her audio raises the **noise level** in rows 6–R (§5.6), which makes eavesdropping harder for everyone, **including you**.
-  - Her Messages with her mom: *"where are u"*, *"on the bus omg"*, *"you said you'd be at grandma's by 11"*, *"I KNOW"*. She's late, defensive, and **her right earbud fell out at Mill Street** when she boarded (it's under seat 9B). That's why she's on speaker.
-  - She's **filming bits of the bus for her story** (Camera, warm white), so her **videos capture things you missed**. If you get on her good side, she'll show you her clips, which is a way to see events from another angle (e.g. who picked up what during the hard brake).
-- **Solutions:** find and return her earbud. The back half of the bus gets **quieter** (a systemic payoff: hearing improves for the rest of the ride). Be honest with her about anything; she can tell when adults lie.
-- **Deadline:** Fairgrounds, 11:48 (she's meeting her grandma at the fair).
-- **Outcomes:** *"Her video of the bus got 40 views and one comment from Grandma: 'who is the nice person in the coat.'"*
+  - She refreshes her own post (19 likes) and her friend Mina's engagement photo (3,212). She checks whether **Callum** has seen her story.
+  - Her Notes hold **"a brief history of men I have never dated"**: five limerences, four crossed out, Callum last. He once lent her a pen.
+  - She's going to the Spring Fair's **book tent**, her favorite day of the year, and also to see Callum's band. At **11:47:20**, standing by the rear door, she sees his story: him with his arm around someone else.
+  - She shoots the bus for her Glint story, so **her clips capture things you missed**. If you get on her good side, she'll show you, which is a way to see events from another angle.
+- **Solutions:** talk books in the Wi-Fi drop (11:29:50–11:33, when she's reading instead of scrolling); be honest about the list; be beside her at 11:47:20 and don't try to fix it. At Ally, remind her the book tent is still there.
+- **Deadline:** Fairgrounds, 11:48.
+- **Outcomes:** see the [Zoe profile](characters/09_zoe_park.md). Full ending: E7, The Book Tent.
 
 ### S9. "Overheard on the 12" (the gentle whodunit)
 - **Starts as:** on the Feed app (orange), several passengers (Zoe, Priya, Sam) are reading and laughing at an anonymous local account, **"Overheard on the 12"**, which posts witty one-liners about Route 12. Mundane.
@@ -448,7 +445,7 @@ Dev and the delivery. The old profile is in [`characters/_cut/`](characters/_cut
 
 ### Quiet thread: Marcus, asleep at R5 (not a story)
 - **Starts as:** a still, dark shape in the warmest corner of the rear bench, already aboard when you board. Tommy: *"Let him sleep, yeah? He's alright."* He never wakes.
-- **What you can do** (all small, all optional, and he never knows): return his cap and the shelter bed ticket that fall at the hard brake (11:22:10) · close the window above him before the rain (11:36) · protect his sandwich from Biscuit (11:31) · ask Zoe to cut him from her video · give his dead phone a power-bank charge (23 unread, caring messages from his sister that he never opens) · leave him your cake.
+- **What you can do** (all small, all optional, and he never knows): return his cap and the shelter bed ticket that fall at the hard brake (11:22:10) · close the window above him before the rain (11:36) · protect his sandwich from Biscuit (11:31) · ask Zoe not to post her "deep" photo of him · give his dead phone a power-bank charge (23 unread, caring messages from his sister that he never opens) · leave him your cake.
 - **Scoring:** none. It doesn't complete a story or choose an ending. It only shows up in his postcard and in Ruth's posts. See the [Marcus profile](characters/05_marcus_reyes.md).
 
 ---
@@ -466,13 +463,13 @@ Dev and the delivery. The old profile is in [`characters/_cut/`](characters/_cut
 | [04](characters/04_biscuit.md) | **Biscuit**, terrier, 15 | Carrier at R1 | Harbor → Greenway Vets | — | — |
 | [05](characters/05_marcus_reyes.md) | **Marcus Reyes**, 48, homeless, asleep | R5 | Already aboard → never (asleep all ride) | Dead, in his pocket (no glow) | **0%** (+25% if charged) |
 | [07](characters/07_ama_boateng.md) | **Ama Boateng**, 26 | 3A | Library Sq → Arts District / Commerce Plaza | Video (purple) | **23% → dies 11:38:10** |
-| [08](characters/08_lena_varga.md) | **Lena Varga**, 41 | 7A | Mill St → Arts District | Video call (purple) | 41% → 14% |
-| [09](characters/09_zoe_park.md) | **Zoe Park**, 15 | 12B | Mill St → Fairgrounds | Video on speaker, Camera (purple) | 57% → 18% |
+| [08](characters/08_lena_varga.md) | **Lena Varga**, 41 | 7A | Mill St → Arts District | Video call (purple) | 41% → 19% |
+| [09](characters/09_zoe_park.md) | **Zoe Park**, 27, grad student | 12B | Mill St → Fairgrounds | Glint (magenta), Camera | 57% → 38% |
 | [10](characters/10_kenji_mori.md) | **Kenji Mori**, 19 | 11A | University → City Hall Annex | Notes (yellow) | 72% → 58% |
 | [11](characters/11_priya_shah.md) | **Priya Shah**, 31 | 4B | Library Sq → Hillcrest | Spark (red) | 48% → 36% |
 | [12](characters/12_sam_okonkwo.md) | **Sam Okonkwo**, 33 | 16A | University → Hillcrest | Spark (red) | **15% → dies 11:46:40** |
 | [13](characters/13_hugo_and_ines_moreau.md) | **Hugo & Inès Moreau**, ~30 | 9B / 10B | Old Town Hall → (should be Central Station) | Maps (green) / Translate (teal) | Hugo **9% → dies 11:31:05**; Inès 62% → 38% |
-| [15](characters/15_diane_okafor.md) | **Diane Okafor**, 58, councilmember | 17B | Central Station → City Hall Annex | Messages, privacy filter (blue) | 94% → 90% |
+| [15](characters/15_diane_okafor.md) | **Diane Okafor**, 66, retired nurse | 17B | Central Station → City Hall Annex | Messages, privacy filter (blue) | 94% → 90% |
 
 ### 8.12 The Rider (you), see [full profile](characters/00_the_rider.md)
 - **A blank slate. [DECIDED]** Unnamed, with no backstory and their face never shown. Their look is fixed: a **navy coat, a hat, and a bag**, with no customization.
@@ -490,19 +487,18 @@ Dev and the delivery. The old profile is in [`characters/_cut/`](characters/_cut
 Power bank (3 charges) ──► Ama (S1) | tourists' map (S6) | Sam (S5) | Marcus's dead phone | YOU (feed, camera)
 Battery warnings ("your phone's about to die") ──► cheaper alternative to the power bank for Ama / Sam
 Lena's address (Kiln Lane) ──► Ama believes you even after her phone dies (S1)
-Zoe's earbud ──► quieter back half ──► better hearing for S4/S5/S9
 Zoe's clips ──► see events you missed
 Tommy's jerky / Ruth's toy ──► Biscuit (S10) ──► protects Marcus's sandwich, lets Ruth be found (S9)
-Zoe's loud videos (before 11:27:30) ──► Priya's "goose videos" message ──► the S5 link (returning the earbud early weakens it)
-Okafor's draft (read from directly behind) ──► Kenji's best ending (S4)
+The University goose (11:26) ──► Priya's "goose" message ──► the S5 link
+Diane's tote / Notes (read from directly behind) + Kenji's draft #4 ──► "You don't grow tomatoes for the tomatoes" ──► Kenji's best ending (S4)
 Your cake ──► left for Marcus, costing your own party's cake
 ```
 
 **Crunch windows:**
-- **11:22–11:25:** hard brake; Ama's banner; Lena and Zoe board; Zoe's earbud drops.
+- **11:22–11:26:** hard brake; Ama's banner; Lena and Zoe board; the goose at University.
 - **11:28–11:33:** Wi-Fi drops; Hugo's phone dies; Biscuit escapes (and goes for Marcus's bag); Kenji's drafts; Spark chat peaks; **the tourists' deadline**. The big one.
 - **11:36–11:42:** rain; Molen Bakery window; Ama's phone dies; Biscuit's deadline; Ama's new stop.
-- **11:45–11:48:** your stop. Get off, or stay for Kenji, and Priya & Sam?
+- **11:45–11:48:** your stop; Zoe's crisis (11:47:20). Get off, or stay for Kenji, and Priya & Sam?
 
 ---
 
@@ -515,10 +511,10 @@ The ending is chosen by **which story you completed** (a full ending, its owner 
 | E1 | **Heads Down** | No story completed | You step off. Through the window the bus glows blue, purple and green: everyone's still on their phones. You plug your phone into your friend's charger, and the picnic is nice. A small, honest ending, not a punishment. |
 | E2 | **Kiln Lane** | S1 completed (Ama) | From the bus, or beside her at Arts District, you watch Ama run up Kiln Lane, two minutes early. |
 | E3 | **Almond Cake** | S2 completed (Walter) | Walter steps off at Molen Street under the windmill sign. Got off with him: he buys you a slice, "the good one". Stayed on: he raises a hand from the bakery door as you pass. |
-| E4 | **The Closing Line** | S4 completed (Kenji) | Kenji and Okafor, talking. Stayed to City Hall Annex: you see him walk in with his last line ready. Off at Fairgrounds: you see them through the window, both laughing. |
+| E4 | **The Closing Line** | S4 completed (Kenji) | Kenji and Diane, talking. Stayed to City Hall Annex: you see him walk in with his last line ready, and her take a seat in the front row. Off at Fairgrounds: you see them through the window, both laughing. |
 | E5 | **On a Bus, Technically** | S5 completed (Priya & Sam) | They meet. Stayed to Hillcrest: they get off together, arguing about the ending of the book. Off at Fairgrounds: they're already sitting together as the bus pulls away. |
 | E6 | **Ferry Pier** | S6 completed (Hugo & Inès) | A ferry horn across the bay. Inès sends you (if your phone's charged) or shows you a grainy photo of the lighthouse. |
-| E7 | **Halmeoni** | S8 completed (Zoe) | Zoe gets off at Fairgrounds with you. Her grandma hugs her; Zoe, without looking at you, shows you her video before running off. |
+| E7 | **The Book Tent** | S8 completed (Zoe) | Zoe gets off at Fairgrounds with you. At the gate she looks toward the bandstand, then turns the other way, to the secondhand book tent. Stayed on: you see her through the window, already kneeling at a crate of books. |
 | E8 | **Overheard** | S9 completed (Ruth) | Ruth's last post is about you, and you're the only one who knows who wrote it. |
 | E9 | **Heads Up** *(rare)* | **Two or more** stories completed | The best ending. As you step off, the bus is **noisy with talking**: no glow at all. Tommy honks twice, and Ruth posts. The only dark seat is R5, where a man is still asleep. |
 
@@ -562,7 +558,7 @@ The Ride Log's **Endings** page tracks every ending across all playthroughs. Eac
 ## 12. Audio Direction
 
 - **Bus:** engine (idle / cruise / climb), doors, kneeling beep, stop chime *ding*, indicators.
-- **Phones:** a whole design language of **notification sounds**, keyboard taps, vibration buzzes on seats, game jingles (Lexi Tiles), video audio leaking from earbuds (tinny), Zoe's speaker, the Translate voice. Phone sounds are spatial, so you can find a phone by its buzz.
+- **Phones:** a whole design language of **notification sounds**, keyboard taps, vibration buzzes on seats, game jingles (Lexi Tiles), video audio leaking from earbuds (tinny), Lena's call on speaker, the Translate voice. Phone sounds are spatial, so you can find a phone by its buzz.
 - **The silence of DND:** Ama's notification has *no* sound. You have to *see* it.
 - **Outside:** gulls, street music, rain on the roof, the parade.
 - **Voices:** see §20 Q2.
@@ -612,7 +608,7 @@ ScreenObservation (SO)     – an authored region of a screen + dwell time + not
 | **`PhoneRunner`** | Runs every phone timeline; notifications; battery; branches when the player intervenes |
 | **`ScreenReadability`**, **`PeekRiskSystem`** | Reading screens; getting caught |
 | `AttentionSystem` | Absorbed / Glancing / Present / Asleep; Heads-Up Moments |
-| `HearingSystem` | Speech and phone audio, noise masking (incl. Zoe), subtitles |
+| `HearingSystem` | Speech and phone audio, noise masking, subtitles |
 | `AwkwardnessSystem` | Social comfort |
 | `ObservationSystem`, `Notebook` | Observations, Problems, Ideas, battery forecasts |
 | `InventorySystem` | Cake, power bank charges, pockets |

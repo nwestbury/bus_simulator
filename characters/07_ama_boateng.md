@@ -188,7 +188,7 @@ A thin phone in a pastel-pink case with a sticker of her own logo design. **DND 
 | Lena | Seat 7A. **Same destination street.** Lena can fix the blazer. Both know fabric (a bonding topic: Ama's parents' shop). |
 | Walter | Asked her for help (11:20:40). She didn't hear. **Bonus:** if Present, she apologizes to him ("I'm so sorry, I had earbuds in"). |
 | Kenji | Can lend him her portfolio pen (he runs out of ink at 11:38). |
-| Zoe | Zoe's speaker is behind her; doesn't reach row 2. |
+| Zoe | None. |
 
 ## 13. Secrets & Easter Eggs
 - The ad card she criticizes (#7) has truly terrible kerning: "M B T  S A F E T Y  F I R S T". The artists should make it terrible on purpose.

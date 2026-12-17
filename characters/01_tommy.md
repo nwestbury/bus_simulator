@@ -39,7 +39,7 @@
 - **Proud:** of the uniform, the job, his clean driving record (zero incidents, a sticker on his locker).
 
 ### The contradiction (his defining trait)
-He'll make you stand behind the yellow line and tell a teenager to use headphones three times, **but** he'll let anyone ride for free. *Safety rules are sacred; fare rules are somebody else's problem.*
+He'll make you stand behind the yellow line and quote you the Code of Conduct by section number, **but** he'll let anyone ride for free. *Safety rules are sacred; fare rules are somebody else's problem.*
 
 ### Values / Fears
 - **Values:** safety, punctuality, doing the job right, steady money.
@@ -112,11 +112,12 @@ A mid-range phone in a plain black case with a cracked corner. **Switched off in
 | 11:20:00 | Stop: Library Sq | Kneels the bus | "Library Square." |
 | 11:22:10 | **Hard brake** (a van cuts in) | Brakes, honks | "WHOA— oh, come ON. Indicate! It's a STICK, man, it's right THERE!" (loud) → "Sorry, folks. Everyone okay?" |
 | 11:22:10–11:23:10 | **Wound up** (see §8) | Muttering | (normal) "Nine years. Nine years I watched people drive like that." |
-| 11:23:30 | Stop: Mill St | Hears Zoe's speaker | "Headphones, please. Code of Conduct, section seven." (Zoe ignores him) |
-| 11:26:00 | Stop: University | | "Headphones, please. That's twice." |
+| 11:23:30 | Stop: Mill St | | "Mill Street." |
+| 11:26:00 | Stop: University | **A goose chases Sam up the step** and tries to board after him (a Heads-Up moment) | "Card, please. …Not you. NOT you. Off. Off!" (loud; then, as the doors close) "Section four covers geese. I'm deciding that." |
 | 11:29:00 | Stop: Old Town Hall | Tourists struggle to tap their cards | "Don't worry about it. Just sit, just sit. Go." (**waves them on free**) "Hilltop, yeah?" (they nod without understanding) |
 | 11:30:40 | Biscuit escapes | | "Ma'am, the dog— section four, the dog needs to be in the carrier!" (loud; adds pressure to S10) |
 | 11:32:00 | Stop: Central Station | **Announces the transfer properly** | "Central Station. Transfer here for Route Thirty to Ferry Pier, Route Five, Route Nine." (clear, but quick English: **HUG-O03**) |
+| 11:32:10 | | Diane Okafor boards; he lights up | "Morning, Nurse Di! Tap there, take your time." |
 | 11:33:10 | **Sharp corner** (a double-parked delivery truck forces it) | Swerves, honks | "Double-parked. DOUBLE. PARKED. On a bus route!" → **wound up** |
 | 11:35:00 | Stop: Riverside Park | | "Riverside Park." |
 | 11:36:00 | Rain | Wipers on; mirror glance at R5 | "And there's the rain. Watch, everyone forgets how to drive now." (If the R5 window was closed and he saw who did it: a nod in the mirror.) |
@@ -136,14 +137,14 @@ A mid-range phone in a plain black case with a cracked corner. **Switched off in
 Every ride, the bus gets stuck behind the parade duck at 11:46:30, about 100 m short of the Fairgrounds stop. The gate is visible through the windshield.
 | Time | Beat |
 |---|---|
-| 11:45:00 | Zoe's grandma texts: *"I found the duck parade!! Come see"*. Zoe can see the fair through the window. |
+| 11:44:00 | Callum's Glint story: *"we're on at 12 🎸 come say hi 👋"*. Zoe can see the fair through the window. |
 | 11:46:40 | Zoe walks up the aisle to the yellow line (bag on her shoulder, phone in hand). |
-| 11:46:45 | **Zoe:** "Hey, can you just let me out here? My grandma's literally right there." |
+| 11:46:45 | **Zoe:** "Sorry, could you possibly let me out here? It's just there." |
 | 11:46:48 | **Tommy** (doesn't look away from the road): "No, boss. Section eleven. Doors open at designated stops." |
-| 11:46:52 | **Zoe:** "It's, like, *right there*." **Tommy:** "So's the stop. Two minutes. Behind the yellow line, please." |
-| 11:46:58 | Zoe stomps back toward her seat (or stands sulking by the rear door) and texts *"bus driver won't let me off 🙄"*. Tommy mutters: "Duck. On a Saturday." |
+| 11:46:52 | **Zoe:** "It's *right* there." **Tommy:** "So's the stop. Two minutes. Behind the yellow line, please." |
+| 11:46:58 | Zoe says "Sorry. Of course." and goes back to stand by the rear door. Tommy mutters: "Duck. On a Saturday." |
 
-- **Always happens**, whatever the player has done (Zoe is always late). **He always says no:** rules are rules, even when he's wound up from the duck and even at Ally Reputation. He won't bend this rule for anyone, including the Rider.
+- **Always happens**, whatever the player has done (Callum's story always lands at 11:44). **He always says no:** rules are rules, even when he's wound up from the duck and even at Ally Reputation. He won't bend this rule for anyone, including the Rider.
 - **For the player:** it shows clearly that **nobody gets off between stops**, which is useful just before the Rider's own stop. Anyone who tries the same thing (walking to the front and asking) gets the same answer and −5 Reputation for talking to him while moving.
 - **Reputation:** Zoe −10 toward Tommy (flavor). If the Rider is at the front during the exchange and backs Tommy ("Rules are rules"), Tommy +5 and Zoe −10 toward the Rider. If the Rider backs Zoe ("Come on, it's right there"), Zoe +5 and Tommy −5.
 - **Exception:** none. (The door stays shut; the 11:48 stop is a 70-second crawl away.)
@@ -174,7 +175,6 @@ Every ride, the bus gets stuck behind the parade duck at 11:46:30, about 100 m s
   | Agreeing about a bad driver | +5 (each, max 3) |
   | **Talking about the game** | +10 (once) |
   | Helping get Biscuit back into the carrier ("section four") | +15 |
-  | Getting Zoe to use headphones | +10 |
   | Complimenting his driving | +10 (once) |
   | Asking about the taxi years | +5 |
 | Helping with the citizenship quiz | +5 per right answer |
@@ -211,7 +211,7 @@ Every ride, the bus gets stuck behind the parade duck at 11:46:30, about 100 m s
   1. "Morning, boss."
   2. "Indicate! It's a STICK! Next to your HAND!"
   3. "Section nine: don't talk to the operator while the vehicle is in motion. Catch me at the stop."
-  4. "Headphones, please. That's three times. I'm counting."
+  4. "Card, please. …Not you, goose."
   5. "Not my department. I drive."
   6. "Nine years in a cab. This job's got a pension. A *pension*, boss."
   7. "In the game I'd just— never mind. In real life we wait."
@@ -248,9 +248,9 @@ Every ride, the bus gets stuck behind the parade duck at 11:46:30, about 100 m s
 | Walter | Saturday regular: "Mr. Finch". Polite, a little protective. |
 | Ruth & Biscuit | Monthly regulars. Polite and wary about the dog ("section four"). **No idea** she's @overheardonthe12. |
 | Marcus | **Lets him ride free every Saturday** and sleep through the layover; wakes him after the second loop for the shelter queue. Knew him from the depot in his cab days. "His business, boss." (This is the real answer to Open Question 3.) |
-| Zoe | The headphones war. |
+| Zoe | None, until 11:46:40, when he won't let her out early. She apologizes; he softens a little ("Two minutes, love."). |
 | Hugo & Inès | Waved them on free; can get them a cab. **He remembers being new and lost here**: "First week, I took the wrong bus four times. Nobody helped. So." |
-| Okafor | **Recognizes her from the local news.** Treats her exactly like everyone else ("Morning, ma'am"). She notices and approves. **Both are children of somewhere else** (her parents immigrated). If they're introduced at a stop, she spots the citizenship booklet: "June? Good luck. I'll be at the ceremony. I always go." |
+| Okafor | **"Morning, Nurse Di!"** She stitched his hand nine years ago (a taxi door, a night shift in A&E), and he's never forgotten. She doesn't remember him and pretends she does. **Both are children of somewhere else** (her parents immigrated). If they're introduced at a stop, she spots the citizenship booklet: "June? My mother cried through hers. Take tissues." |
 | Others | "Boss." |
 
 ## 13. Secrets & Easter Eggs

@@ -89,7 +89,7 @@ A mid-range phone in a case styled like a library card (stamped dates). Brightne
 | 11:21:30 | Priya | "morning. I read the last page of your bio first too" | |
 | 11:25:00 | Priya | "what are you up to today?" | |
 | 11:27:10 | S. | "on a bus. heading to Hillcrest. you?" | **"Hillcrest" is her stop too** |
-| 11:27:20 | Priya | "on a bus. a teenager is playing goose videos at full volume" | (Zoe, 12B, on speaker until 11:27:30). **Alt, if Zoe already has her earbud back:** "on a bus. everyone's on their phone. including me 🙃" (a weaker clue: returning the earbud early costs you this one) |
+| 11:27:20 | Priya | "on a bus. a goose just chased a man onto it" | (the University goose, 11:26:00; **the man was Sam**) |
 | 11:28:30 | S. | "no way, me too 😂" | |
 | 11:28:40 | Priya | "must be a goose kind of day" | **She doesn't connect it** |
 | 11:30:20 | Priya | "an old man is trying to send a photo and nobody's helping. I feel bad. I'm also not helping" | (Walter) |
@@ -111,7 +111,7 @@ A mid-range phone in a case styled like a library card (stamped dates). Brightne
 |---|---|---|---|
 | 11:20:00 | Boards at Library Sq | Sits 4B, book in lap, phone up | — |
 | 11:21:00–11:46:40 | 4B | Smiling at her phone, alternating with reading | Occasional laugh through her nose |
-| 11:27:20 | | Glances back at Zoe (12B), amused | — |
+| 11:27:20 | | Glances back down the bus for the goose's victim, amused, but can't tell who it was | — |
 | 11:30:20 | | Glances at Walter, guilty | (whisper) "Someone should help him." (**PRI-O02**) |
 | 11:31:00 | Biscuit | Laughs, types | — |
 | 11:32:20 | | Types "wait are you", deletes it | — |
@@ -132,7 +132,7 @@ A mid-range phone in a case styled like a library card (stamped dates). Brightne
 - **Openers:** Absorbed: "Hm? Sorry." · Present (sad): "Sorry. I'm fine. It's fine."
 - **Topics unlocked by Ideas:**
   - **"Is that the Almanac?"** (cover seen): her eyes light up. "Have you read it? The ending is—" (spoilers) **She tells you she's been chatting with someone who's read it 3 times.** (PRI-O04)
-  - **"I think the person you're talking to is on this bus."** (needs the matching messages from **both** phones: the goose videos plus "on a bus" plus Hillcrest): "…What?" She looks around. **You need to point** (the Show gesture) at Sam → **the S5 climax** (see Sam's profile).
+  - **"I think the person you're talking to is on this bus."** (needs the matching messages from **both** phones: the goose plus "on a bus" plus Hillcrest): "…What?" She looks around. **You need to point** (the Show gesture) at Sam → **the S5 climax** (see Sam's profile).
   - **"Is that a dog on the bus, or a goose?"** (callback: needs both chats' dog/goose lines; say it loudly enough to reach both 4B and 16A, so you must be standing mid-bus at row 5/6). Both look up at once.
   - **The bookmark:** give it back to her (a polite +), **or** give it to Sam (see Sam).
   - **"Someone should help him."** (Walter): if you say "Let's both help him", she comes with you. **A bonus chain-kindness beat** (+10 Reputation with Walter and Priya).
@@ -150,7 +150,7 @@ A mid-range phone in a case styled like a library card (stamped dates). Brightne
 |---|---|---|---|
 | PRI-O01 | She's reading *The Lighthouse Keeper's Almanac*. | any | Link to Sam |
 | PRI-S01 | Spark chat with "S." (a lighthouse photo). | 11:21+ | Problem setup |
-| PRI-S02 | "on a bus. a teenager is playing goose videos at full volume" | 11:27:20 | **Key link** (with Sam's "me too") |
+| PRI-S02 | "on a bus. a goose just chased a man onto it" | 11:27:20 | **Key link** (with Sam's "me too") |
 | PRI-S03 | "wait now there's a dog loose" | 11:31 | Key link |
 | PRI-S04 | S. said he's heading to Hillcrest. | 11:27 | Link: same stop |
 | PRI-S05 | She typed "wait are you", then deleted it. | 11:32:20 | She suspects too |

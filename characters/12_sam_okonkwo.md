@@ -89,7 +89,7 @@ An older phone in a rugged waterproof case (work), a cracked camera lens, bright
 |---|---|---|---|
 | 11:26:30 | Spark: re-reads her bio | 17A, ≤ 1 m (dim!) | SAM-S01 |
 | 11:27:10 | Sends "on a bus. heading to Hillcrest. you?" | | **SAM-S02** |
-| 11:28:30 | Receives "on a bus. a teenager is playing goose videos at full volume" (11:27:20) → sends "no way, me too 😂" | | **SAM-S03 (key)** |
+| 11:28:30 | Receives "on a bus. a goose just chased a man onto it" (11:27:20) → sends "no way, me too 😂" (he *was* the man, and doesn't say so) | | **SAM-S03 (key)** |
 | 11:29:00 | Port Authority: "STATUS OK ✓" | | flavor |
 | 11:30:00 | Lexi Tiles word of the day: BEACON | | flavor |
 | 11:31:00 | Receives "wait now there's a dog loose" → **he looks around the bus** (head up for 4 s: a Heads-Up beat) | | **SAM-S04 (key)** |
@@ -107,7 +107,7 @@ An older phone in a rugged waterproof case (work), a cracked camera lens, bright
 |---|---|---|---|
 | 11:26:00 | Boards at University | Sits 16A, climbing bag at his feet | — |
 | 11:26:30–11:46:40 | 16A | Phone close, dim; thumb on the brass ring between messages | — |
-| 11:27:20 | | Glances toward Zoe (12B, two rows ahead) | (soft laugh) |
+| 11:27:20 | | Glances back out the rear window toward the University stop | (soft laugh) "Tried to get on with me." |
 | 11:31:00 | Biscuit | **Head up, scanning the bus**, sees Priya's beret **from behind**, hesitates | (whisper) "…Right." (**SAM-O02**) |
 | 11:36:00 | Rain | Unzips the jacket (the ID badge becomes visible) | — |
 | 11:46:40 | **Phone dies** | Stares at the black screen, sees his own reflection | "No. No no no. Not now." (normal, **SAM-O04**) |
@@ -145,7 +145,7 @@ An older phone in a rugged waterproof case (work), a cracked camera lens, bright
 |---|---|---|---|
 | SAM-O01 | He's reading the Almanac (the spine). | any | Link to Priya |
 | SAM-S02 | "on a bus. heading to Hillcrest." | 11:27:10 | Link |
-| **SAM-S03** | "no way, me too 😂" (re: the goose videos) | 11:28:30 | **Key** |
+| **SAM-S03** | "no way, me too 😂" (re: the goose) | 11:28:30 | **Key** |
 | **SAM-S04** | Receives "there's a dog loose" and looks around. | 11:31 | **Key** |
 | SAM-S05 | Typed "are you on the 12", deleted it. | 11:31:30 | He suspects |
 | SAM-S06 | Typing "are you on the…" when it dies. | 11:45:30 | Crisis |
@@ -161,7 +161,7 @@ An older phone in a rugged waterproof case (work), a cracked camera lens, bright
 |---|---|
 | Priya | The match. "The beret woman" he's noticed for months. |
 | Hugo & Inès | Their destination is his lighthouse. **He can help them** if introduced (an alternate S6 route: he speaks a little French). |
-| Zoe | Her goose videos are the shared reference. |
+| Zoe | She watched the goose chase him onto the bus. |
 | Biscuit | The dog. The shared reference. |
 | Marcus | None. |
 

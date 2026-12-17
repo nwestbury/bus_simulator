@@ -8,7 +8,7 @@
 | Occupation | First-year environmental science student; volunteer at the **Elm Street Community Garden** |
 | Seat | **11A** (row 6, curb side, just behind the rear door) |
 | Boards / exits | **University (11:26:00)** → **City Hall Annex (11:51:00)** |
-| Story | **S4: The Closing Line** (with Councilmember Okafor) |
+| Story | **S4: The Closing Line** (helped by Diane Okafor, his grandfather's plot neighbor) |
 | Attention at start | **Absorbed** in Notes (typing, deleting) and Search |
 | Phone / glow | Notes (yellow), Search (white) |
 | Battery | 72% → 58% |
@@ -80,7 +80,7 @@ A budget phone with a heavily cracked screen protector (readable, but cracks add
   - 11:34 Aiko: "the ending is: vote no. done"
   - 11:34 Kenji: "it needs to be good"
   - 11:45 Aiko: "Ken. It's already good."
-- **Garden group chat "Elm St Growers 🌱":** 40 people sending encouragement and bee emojis.
+- **Garden group chat "Elm St Growers 🌱":** 40 people sending encouragement and bee emojis. **11:42:20, "Diane O.":** "Hiroshi's Kenji?? I'll be in the front row." He doesn't know who Diane O. is. (**KEN-S09**, cross-link with OKA-S06)
 
 ### 5.5 Battery curve
 | Time | % |
@@ -95,7 +95,7 @@ A budget phone with a heavily cracked screen protector (readable, but cracks add
 | 1 | 11:27:00 | "In conclusion, please vote no." | "Boring." |
 | 2 | 11:27:40 | "Gardens are the lungs of the city." | "Everyone says that." |
 | 3 | 11:28:30 | "Bees can't come to public comment, so I'm here for them." | (laughs once) "Too jokey?" |
-| 4 | 11:29:40 | "What would my grandfather say?" | "I don't know what he'd say. That's the problem." |
+| 4 | 11:29:40 | "What would my grandfather say?" | "I don't know what he'd say. That's the problem." (**KEN-S04**: Diane knows) |
 | 5 | 11:31:20 | "Parking spaces don't grow tomatoes." | "…Kind of good? No." |
 | **6** | **11:34:40** | **"A garden is the only place in this city where you can watch something grow on purpose."** | (long pause) "…No. Too poetic." **(The best one. He deletes it.)** |
 | 7 | 11:35:50 | "Thank you for your time." | "Ugh." |
@@ -119,7 +119,7 @@ A budget phone with a heavily cracked screen protector (readable, but cracks add
 | 11:27:00–11:49:30 | | Typing and deleting drafts, mouthing the speech | (whisper, Clear ≤ 1 m) "Intro, bees, history, ask. Intro, bees, history, ask." (**KEN-O01**) |
 | 11:28:00 | | Stopwatch run-through (mouths silently, 1:52) | |
 | 11:30:40 | Biscuit | Looks up, smiles briefly | — |
-| 11:32:00 | Central Station: **Okafor boards** and sits at 17B, behind him | **Doesn't notice her** | — |
+| 11:32:00 | Central Station: **Diane boards** and sits at 17B, three rows behind him | **Doesn't notice her** | — |
 | 11:33:00 | | Checks the Bees app, calms down | (soft) "Plus point four. Good job, hive two." |
 | 11:37:00 | | Takes out the printed speech and pen | |
 | 11:38:00 | | **Pen dies** | "No— come on—" (**KEN-O02**) |
@@ -140,7 +140,7 @@ A budget phone with a heavily cracked screen protector (readable, but cracks add
   - **"Draft six was the one."** (needs KEN-S06): "You read—? …Which one was six? …*Watch something grow on purpose.*" He retypes it. **Big S4 progress.**
   - **"Your pen died?"** → give the pen (or get Ama's). He annotates the paper speech.
   - **"Tell me about the garden."** → 45 s about bees, Grandpa, the pumpkin. **If you then say "That. Say that."**: he realizes the ending is already in him (an alternate ending to draft #6: "My grandfather grew things there on purpose. Please let us keep doing that.").
-  - **Introduce Okafor:** "I think you two are going to the same meeting." (Needs OKA-S01/S02, from her agenda or lanyard.) **The S4 climax** (see Okafor's profile).
+  - **Introduce Diane:** "I think you two are going to the same meeting." (Needs OKA-O01, OKA-O02 or OKA-S06: her Growers tote, her agenda, or her message.) **The S4 climax** (see Diane's profile). With KEN-S04, ask her what his grandfather used to say: **"You don't grow tomatoes for the tomatoes."** The closing line becomes *"My grandfather used to say you don't grow tomatoes for the tomatoes. Please don't sell the reason."*
   - **"It's already good."** (needs KEN-S08: Aiko's 11:45 text, or you've read the speech yourself): "…You think?"
 - **Sample lines:**
   1. "Intro, bees, history, ask. Intro, bees, history, ask."
@@ -149,8 +149,8 @@ A budget phone with a heavily cracked screen protector (readable, but cracks add
   4. "I have eight seconds for an ending. EIGHT."
   5. "Um, so yeah. That's what I'm going to say. 'Um, so yeah.'"
   6. "Wait. You liked that one? That one's *good*?"
-  7. "You're a councilmember? Like— on the council? *The* council?"
-  8. (to Okafor, small) "Please don't sell it."
+  7. "You had the plot next to Grandpa's? *You're* Diane O.?"
+  8. (to Diane, small, once he knows) "Thank you for keeping it."
 
 ## 10. Observations
 | ID | What | When | Feeds |
@@ -162,13 +162,16 @@ A budget phone with a heavily cracked screen protector (readable, but cracks add
 | KEN-O02 | His pen died. | 11:38 | Give a pen |
 | KEN-S07 | Searches (shaking hands, crying). | various | Empathy |
 | KEN-S08 | Aiko: "It's already good." | 11:45 | Pep talk |
-| KEN-O03 | Volunteer badge: Elm St Garden. | 11:26:10 | Link to Okafor's Item 7 |
+| KEN-S04 | Draft #4: "What would my grandfather say?" | 11:29:40 | **Key: Diane knows the answer** |
+| KEN-S09 | Growers chat: "Diane O." will be in the front row. | 11:42:20 | Link to Diane |
+| KEN-O03 | Volunteer badge: Elm St Garden. | 11:26:10 | Link to Diane's tote (plot 14) |
 
 ## 11. Story Role & Outcomes
 - **Deadline:** City Hall Annex 11:51 (**after the Rider's stop**). The intro to Okafor must happen between 11:32 and 11:48, or you stay on.
 - **Postcards:**
-  - Draft #6 + Okafor intro: *"The garden was saved. Draft #6 is painted on the gate."*
-  - Okafor intro only: *"Okafor asked him to join the parks advisory board. He said 'um, yes.'"*
+  - Draft #6 + Diane intro: *"The vote was 5–4 to keep the garden. Kenji says it was the line; Diane says it was the boy. Draft #6 is painted on the gate."*
+  - Diane intro + the tomatoes line: *"'Please don't sell the reason.' Someone on the council quoted it back to him afterward. Diane gave him the key to plot 15."*
+  - Diane intro only: *"He looked at the woman in the front row the whole time. His hands only shook a little."*
   - Draft #6 only: *"He gave the speech. The vote was postponed. There's still a chance."*
   - Pen only: *"He read from his notes. His hands shook. He did it anyway."*
   - Nothing: *"He ended with 'Um, so yeah.' It's parking now. The bees moved to a rooftop downtown."*
@@ -176,7 +179,7 @@ A budget phone with a heavily cracked screen protector (readable, but cracks add
 ## 12. Relationships
 | Passenger | Relationship |
 |---|---|
-| Okafor | Doesn't know she's on the bus. **She's the decider.** |
+| Diane | Doesn't know she's on the bus. Knows her only as "Diane O." in the Growers chat. She had the plot next to his grandfather's for 22 years, and has kept it since he died. |
 | Ruth | **Built the garden petition website for free** last year. Recognizes him from its photo: "You're the garden kid. I made your website." |
 | Zoe | Across the aisle. Recognizes him from the petition. |
 | Ama | Can lend a pen. |
@@ -186,7 +189,7 @@ A budget phone with a heavily cracked screen protector (readable, but cracks add
 - The seed packet says "Hiroshi's shiso 2019". If the garden's saved, the postcard shows shiso growing on the gate.
 
 ## 14. Animation & Audio
-- Hunched close-phone typing, thumb hovering over delete, mouthing, knee bounce, glasses push, pen-scribble-dies, red-faced cover, standing with sudden posture (when inspired), a handshake with Okafor (nervous, two-handed).
+- Hunched close-phone typing, thumb hovering over delete, mouthing, knee bounce, glasses push, pen-scribble-dies, red-faced cover, standing with sudden posture (when inspired), a handshake with Diane (nervous, two-handed), box breathing with her.
 - Audio: phone keyboard clicks (soft), sighs, the stopwatch beep.
 
 ## 15. Open Questions

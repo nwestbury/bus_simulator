@@ -104,7 +104,7 @@
   ```
   **The key S9 clue:** every post on the Feed shows the small label **"via q12bot"** under it. See the same name in her terminal and the mystery's solved.
 - **`prod-fire`**: from 11:33:00: "🔴 ALERT: order-service p99 latency > 2s". She fixes it by 11:35 (types furiously; mutters "come on, come on"). **Mundane, and it's why she's off guard during that window.**
-- **Drafts folder** (in `notes`): three posts she wrote and **deleted** as too mean (the wedding-dress video call, the teenager on speaker, the man asleep "on company time"), and one she keeps but never posts:
+- **Drafts folder** (in `notes`): two posts she wrote and **deleted** as too mean (the wedding-dress video call, the woman in 12B refreshing her own likes), and one she keeps but never posts:
   > *"Everyone on the Twelve is looking at a screen. So am I. I'm just looking at all of you through mine. I don't know which is worse."*
 
 ### 5.4 Contacts & threads (phone)
@@ -126,7 +126,7 @@
 |---|---|---|---|
 | 11:17:10 | 11:19:00 | "Saturday on the Twelve. A gentleman in a tweed cap is attempting to defeat his phone. The phone is winning." | always |
 | 11:19:30 | 11:21:00 | "Tweed cap has asked 4 people for help with his phone. 0 have looked up. We are all monsters." | if nobody has helped Walter. **Alt:** "Someone on the Twelve just helped tweed cap with his phone. Restoring my faith, slightly." |
-| 11:24:30 | 11:26:10 | "New passenger is playing what I can only describe as a goose argument, at full volume." | always (Zoe) |
+| 11:26:20 | 11:28:00 | "A goose just tried to board the Twelve at University. The driver asked it for a card." | always |
 | 11:30:00 | 11:31:20 | "The Twelve's Wi-Fi has died under the overpass. Several of us have been forced to look at each other." | always |
 | 11:30:38 | **11:32:40** | "The dog is free. The dog is thriving." | always. **She typed it *two seconds before* Biscuit got out** (she saw the latch go). Published while she's still chasing him: **a trap for players matching times** ("she was too busy chasing her dog, so it can't be her") |
 | 11:33:20 | 11:35:00 | "Two tourists studying a map with the confidence of people heading the wrong way." | if the tourists are still aboard |
@@ -249,8 +249,8 @@
 | Zoe | **Zoe is her biggest fan**, unknowingly. Ruth secretly finds her funny. |
 | Priya, Sam | Both follow the account. Her `bus_notes.md` has already noticed the two Spark users. |
 | **Kenji** | **She built the Elm St garden petition website for free** last year (her one act of public kindness, and she won't admit it). She recognizes him from the site's photo. If they're introduced: "You're the garden kid. I made your website." |
-| Marcus | Sees him most Saturdays. **Won't post him**, ever ("There are rules."), the same rule that protects Okafor. If the Rider charges his phone, she posts about the **Rider** instead (§6). If asked about him: "R5. I don't post him. There are rules." |
-| Okafor | Recognizes her. Never posts about her (her rule: never out people). |
+| Marcus | Sees him most Saturdays. **Won't post him**, ever ("There are rules."). If the Rider charges his phone, she posts about the **Rider** instead (§6). If asked about him: "R5. I don't post him. There are rules." |
+| Okafor | None. Ruth thinks she's the only person on the bus who isn't performing anything, and never posts about her. |
 | Biscuit | Her whole heart. Gran's dog. |
 
 ## 13. Secrets & Easter Eggs

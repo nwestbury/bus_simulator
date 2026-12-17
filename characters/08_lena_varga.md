@@ -11,7 +11,7 @@
 | Story | **Helper** for S1 (Ama's blazer, Kiln Lane), plus her own mini-problem (Biscuit's pawprint on the dress) |
 | Attention at start | **Absorbed**: on a **video call** with a panicking bride, phone held at face height |
 | Phone / glow | Video call (purple). The **bride's face is visible** on her screen to anyone behind her |
-| Battery | 41% → 14% |
+| Battery | 41% → 19% |
 | Voice | Calm, warm, Hungarian-accented English, "darling", soothing professional patience that cracks when she's alone |
 | In one sentence | The calmest person in a crisis, as long as the crisis is someone else's. |
 
@@ -19,7 +19,7 @@
 
 ### Backstory
 - Born in Budapest, came to Marlow Bay at 19. Learned sewing from her grandmother. Has altered 900+ wedding dresses.
-- Today: delivering **the wedding dress** for **Chloe**, a bride getting married at 1 PM at **The Kiln** gallery (**14 Kiln Lane**, the *same building* where Halberd & Finch have their studio upstairs).
+- Today: delivering **the wedding dress** for **Chloe**, a bride getting married at 1 PM at **The Glasshouse** (**31 Kiln Lane**), a wedding venue on the *same street* as Halberd & Finch's studio at The Kiln (no. 14).
 - Chloe is spiraling: the veil, the weather, the groom's mum. Lena has been on a video call with her since Mill Street.
 - Lena's own problem (unseen by anyone): her shop lease ends next month; she's not sure she can renew. She never mentions it unless asked "How are *you*?" (which nobody ever asks).
 
@@ -48,7 +48,7 @@
 |---|---|---|---|
 | **Wedding dress** in a garment bag | Lap and floor | Biscuit event | The train pokes out of a gap in the bag zip, on the floor by 7A. **Biscuit steps on it at 11:30:55**: a muddy pawprint |
 | **Sewing kit** (a tackle box) | Floor | Yes, via Lena | Contains: pins, needles, thread, **spare silk scarf** (ivory, a backup veil sample), stain wipes (**out**, an empty packet: she used the last one this morning), a seam ripper, a mini steamer (no power! A wry joke: no ports) |
-| Phone | Hand, held at face height | Peek (from behind: 8A, or standing at the rear door) | |
+| Phone | Hand, held at face height | Peek (from 8A beside her, at an angle, or standing in the rear-door well behind her) | |
 | Tape measure | Neck | Flavor | She'll measure your coat if you chat long enough: "You need it taken in, my dear." |
 
 ## 5. Phone
@@ -62,7 +62,7 @@ A large phone in a leather wallet case (with business cards inside), brightness 
 
 ### 5.3 Apps & content
 - **Video call with Chloe:** live and scripted (see timeline). Chloe is at a hair salon with rollers in.
-- **Calendar:** "SAT 1PM — Chloe & Dan — THE KILN, 14 KILN LANE (deliver by 12)". **Readable during the 11:34 call pause** (when she checks her schedule). **The address is a key link to Ama.**
+- **Calendar:** "SAT 1PM — Chloe & Dan — THE GLASSHOUSE, 31 KILN LANE (deliver by 12)". **Readable during the 11:34 call pause** (when she checks her schedule). **The street is a key link to Ama** (her banner says 14 Kiln Lane).
 - **Bank:** "Lease renewal: due June 30" (11:39, a brief check; only for observant peekers; it unlocks the "How are *you*?" conversation).
 
 ### 5.4 Contacts & threads
@@ -77,16 +77,17 @@ A large phone in a leather wallet case (with business cards inside), brightness 
 | 11:34:00 | 26% | Call pause (Chloe's hairdresser) |
 | 11:36:00 | 23% | Call resumes |
 | 11:38:00 | 20% | Low Power; she ends the call: "Darling, my phone, I'll see you at twelve." |
-| 11:42:30 | 14% | Exits |
+| 11:39:00 | 20% | Bank app, 4 s |
+| 11:42:30 | 19% | Exits (locked, Low Power, near-idle drain) |
 
 ## 6. Phone Timeline
 | Time | Beat | Screen | Readable from | Obs |
 |---|---|---|---|---|
-| 11:23:30 | Video call (Chloe in rollers) | Chloe's face, call timer | Behind (8A, standing at the rear door), ≤ 1.5 m (faces are big) | LEN-S01 |
+| 11:23:30 | Video call (Chloe in rollers) | Chloe's face, call timer | 8A beside her (angled) or the rear-door well behind her, ≤ 1.5 m (faces are big) | LEN-S01 |
 | 11:24:00–11:30:00 | Chloe talks (audible ≤ 1.2 m) | | Hearing | LEN-O01 |
 | 11:30:55 | **Biscuit on the dress**: Lena flips the camera to the ceiling so Chloe can't see | | | LEN-O02 |
-| 11:34:00 | Call on hold → Calendar | **"THE KILN, 14 KILN LANE (deliver by 12)"** | ≤ 1.2 m behind | **LEN-S02 (key, links Ama)** |
-| 11:36:00 | Call resumes | | | |
+| 11:34:00 | Call on hold → Calendar | **"THE GLASSHOUSE, 31 KILN LANE (deliver by 12)"** | ≤ 1.2 m: 8A or the rear-door well | **LEN-S02 (key, links Ama)** |
+| 11:36:00 | Call resumes, just as the rain hits: Chloe, shrieking, "IT'S RAINING, LENA." | Chloe at the salon window | Hearing ≤ 1.2 m | |
 | 11:38:00 | Ends call (Low Power) | | | |
 | 11:39:00 | Bank app: "Lease renewal due June 30" (4 s) | | ≤ 1 m | LEN-S03 |
 
@@ -103,26 +104,45 @@ A large phone in a leather wallet case (with business cards inside), brightness 
 | 11:23:40–11:30:50 | 7A, phone up | Video call, soothing | "Darling. Breathe. The veil is perfect. I steamed it myself." |
 | 11:27:00 | | Walter asks her about a bakery | Holds up a finger: "One second, my dear." (never returns) |
 | 11:30:55 | **Biscuit** | Sees the pawprint, freezes | (off camera, quietly, in Hungarian) "Jaj, ne." (**"Oh no."**) |
+| 11:31:05 | | Glances back at Zoe's raised phone (clip #3) | (firm, to Zoe) "No photos of the dress, darling. Bad luck." |
 | 11:31:10 | | Hides it from Chloe, now anxious | "Everything is perfect, darling." (a lie) |
 | 11:34:00 | | Call on hold; checks the calendar; looks at the pawprint; despair | (whisper) "I have no wipes. I have NO wipes." (**LEN-O03**) |
+| 11:36:00 | Rain | Pulls the garment bag up off the floor onto her lap; back on the call | "It will stop, darling. Ten minutes. I promise you." |
 | 11:38:00 | | Ends the call; sits back, tired | (sigh) |
 | 11:39:00 | | Bank app; closes it fast | — |
-| 11:40:10 | Rainbow | Smiles | "Ah. Good luck, that." |
+| 11:40:10 | Rainbow | Smiles | "Ah. Good luck, that." (then, to herself) "Rain at eleven thirty-six, she said. She never said rainbow." |
 | 11:42:30 | Arts District | Exits with the dress | "Kiln Lane, Kiln Lane." |
 
-## 8. Attention & Awkwardness
-- **Absorbed** (call) until 11:38:00. Can be **briefly** interrupted at the call pause (11:34–11:36) **or** by a quiet word ("Excuse me, the dress is on the floor"): +5 only.
+## 8. Attention, Awkwardness & Reputation
+- **Absorbed** (call) until 11:38:00. Can be **briefly** interrupted at the call pause (11:34–11:36) **or** by a quiet word ("Excuse me, the dress is on the floor"): +5 Awkwardness only.
+- **Prevention:** that quiet word **before 11:30:55** makes her tuck the train into the bag ("Thank you, my dear."). Biscuit sniffs the bag and moves on: **no pawprint**. +10 Reputation, but the pawprint route to Trusts you (+30) is gone.
 - **After 11:38:** Present, tired, open.
 - **Awkwardness:** ×1.0; ×0.3 if you talk about fabric, sewing, or ask how *she* is; ×2.0 if you touch the dress.
-- **Trust gate:** she won't hand over items to a stranger. **You must chat first** (any conversation ≥ 1 exchange while she's Present or on hold).
+- **Peek tolerance:** low while the call is live (the screen is a face: being watched by a stranger feels like a third person on the call). Caught peeking: the spec default (−20). Dark frames: none (the screen is always lit during the call). The calendar (11:34–11:36) and the bank app (11:39) are the private moments.
+
+**Reputation** (starts at 0; spec §5.9)
+| Action | Change |
+|---|---|
+| Fix the pawprint with the wet wipes | **+30** |
+| Fix it with the Rider's tissues ("Better. Not perfect.") | +15 |
+| Warn her the train is on the floor before 11:30:55 | +10 |
+| Fabric, sewing or wedding talk (after 11:38, or on hold) | +5 to +10 |
+| "How are *you*?" (needs LEN-S03) | +15 |
+| Tell her about Walter's bakery (she apologizes) | +5 |
+| Touch the dress | −15 (default), and Awkwardness ×2 |
+| Camera pointed at the dress | −15 (default): "Bad luck, darling." |
+| Interrupt the live call for something trivial | −5 |
+
+- **Trusts you (+30):** opens her kit for you, **pins the ivory scarf on Ama's blazer**, and **walks Ama to Kiln Lane**. These helper actions for another passenger's story count as **Trusts-tier**, the exception in spec §5.9, so that the Lena route into S1 doesn't cost a second Ally. She also measures your coat.
+- **Ally (+60):** vouches for you. To Ama, after her phone dies: "This one is all right, darling. Listen to them." That counts as Ama's second source even if you never saw LEN-S02. (She has no story of her own, so Ally earns no ending.)
 
 ## 9. Conversation
 - **Voice & tics:** "darling" (brides), "my dear" (others), Hungarian under her breath, sewing metaphors ("We'll take it in", "It's all in the seams").
 - **Topics unlocked by Ideas:**
   - **"I can help with the pawprint."** (needs LEN-O02 or LEN-O03) → requires a cleaning solution: **wet wipes from Tommy's lost-property box** (at a stop; he makes you sign the log) **or the Rider's tissues** (partial: "Better. Not perfect.") → fixed = she's grateful: **unlocks her help**.
-  - **"Could you help her?"** (Ama's blazer): with trust, she **pins the ivory silk scarf** over the coffee stain: "Very editorial." Ama's outfit is complete.
-  - **"Where are you headed?"** → "The Kiln. Kiln Lane. A wedding." → **link with AMA-S03** → introduce: "She's going to Kiln Lane too!" → Lena: "Then she walks with me, darling. I know the way." **This solves S1's "where is Kiln Lane" problem.**
-  - **"How are *you*?"** (after LEN-S03, the lease): she pauses a long time. "…Nobody asks that." Tells you about the shop. **No mechanical effect; a big emotional one** (her postcard changes, and a +1 to the "Heads Up" count).
+  - **"Could you help her?"** (Ama's blazer; needs **Trusts you**): she **pins the ivory silk scarf** over the coffee stain: "Very editorial." Ama's outfit is complete.
+  - **"Where are you headed?"** → "The Glasshouse. Kiln Lane. A wedding." (**LEN-O04**) → **link with AMA-S03** → introduce: "She's going to Kiln Lane too!" → Lena (needs **Trusts you**): "Then she walks with me, darling. I know the way. The Kiln is the one with the chimney." **This solves S1's "where is Kiln Lane" problem.** Below Trusts: she just says "Arts District. Get off with me." (still a small help).
+  - **"How are *you*?"** (after LEN-S03, the lease): she pauses a long time. "…Nobody asks that." Tells you about the shop. **No story effect; a big emotional one** (her postcard changes; +15 Reputation).
   - **Measure the Rider:** if you ask about the tape measure: "Stand up. …You need your coat taken in. Come to the shop."
 - **Sample lines:**
   1. "Darling. Breathe. In. Out. The veil is perfect."
@@ -140,27 +160,37 @@ A large phone in a leather wallet case (with business cards inside), brightness 
 | LEN-O01 | She's on a call with a stressed bride. | 11:23:40+ | Context |
 | LEN-O02 | Biscuit left a pawprint on the dress train. | 11:30:55 | Problem: pawprint |
 | LEN-O03 | "I have no wipes." | 11:34 | Needs a cleaner |
-| **LEN-S02** | Calendar: The Kiln, 14 Kiln Lane. | 11:34:00–11:36:00 | **Links to Ama** |
+| LEN-O04 | She's going to Kiln Lane ("The Glasshouse. Kiln Lane."). | any conversation, or LEN-S02 | **Links to Ama** (cited in Ama's profile) |
+| **LEN-S02** | Calendar: The Glasshouse, 31 Kiln Lane. | 11:34:00–11:36:00 | **Links to Ama** |
 | LEN-S03 | Lease renewal due. | 11:39 | "How are you?" |
 | LEN-O05 | Her kit has an ivory silk scarf. | when she opens it (11:34:30, looking for wipes) | Ama's blazer solution |
 
 ## 11. Story Role & Outcomes
 - Helper in S1. Her own mini-problem: the pawprint.
+- **No story of her own, so no full ending.** Fixing the pawprint, preventing it, and asking how she is are all **small helps**: they change postcards only. Her value is as Ama's helper (Trusts-tier, see §8).
 - **Postcards:**
   - Pawprint fixed + asked how she is: *"Chloe's wedding was perfect. Lena renewed the lease. Ama designed her a new shop sign, for free."* (if Ama was helped too)
   - Pawprint fixed: *"The dress was perfect. Nobody ever knew about the dog."*
+  - Pawprint prevented: *"Nine hundred and one dresses. Not one dog."*
   - Not fixed: *"Chloe noticed the pawprint. She laughed. 'Now it has a story.' Lena didn't sleep for a week."*
   - Asked how she is: *"Someone asked. It helped more than she expected."*
 
 ## 12. Relationships
 | Passenger | Relationship |
 |---|---|
-| Ama | **Same destination building.** Fabric talk. Natural allies. |
+| Ama | **Same street** (Kiln Lane: Lena at no. 31, Ama at no. 14). Fabric talk (Ama's parents' shop). Natural allies. |
 | Biscuit | Nemesis (as of 11:30:55). |
 | Walter | Brushed off ("one second"). **If she's told about him later, she apologizes and knows Molen Bakery: "The windmill! I buy my pastries there."** (a third S2 source). |
 | Tommy | Has the wet wipes (lost property). |
 | Zoe | Zoe films the dress. Lena: "No photos of the dress, darling. Bad luck." |
-| Ruth | Posted about her (a deleted draft). |
+| Ruth | Wrote a mean draft post about her video call, then deleted it (Ruth's Drafts). Lena never knows. |
+| Priya | None (4B, front half). |
+| Kenji | None. He's at 11A just behind the door well and can hear Chloe; it doesn't help his concentration. |
+| Sam | None. |
+| Hugo & Inès | None. |
+| Okafor | None. |
+| Marcus | None. Biscuit goes from her dress straight to his bag (11:31:00). |
+| The Rider | A stranger until spoken to. Will measure your coat: "Come to the shop." |
 
 ## 13. Secrets & Easter Eggs
 - **Chloe** is never seen in person, only on Lena's screen. If you peek during the "sleeves" line, Chloe looks directly at the camera, so it seems to be looking at *you*.
@@ -171,5 +201,6 @@ A large phone in a leather wallet case (with business cards inside), brightness 
 - Audio: Chloe's voice (phone-filtered), garment bag rustle (**Biscuit hates it**), pins clicking.
 
 ## 15. Open Questions
-1. Is it too convenient that Ama's interview and Lena's wedding are in the same building? (It could be "the same street" instead.)
+1. ~~Same building or same street?~~ **Decided: same street** (The Glasshouse, 31 Kiln Lane vs The Kiln, 14 Kiln Lane).
 2. Should Chloe be able to see the Rider in the background of the call (a fourth-wall-ish moment)?
+3. **Prevention** (a quiet word before 11:30:55 means no pawprint) is new in this review. It trades the +30 fix for +10. OK?
