@@ -1,0 +1,119 @@
+/* Phone screens and in-world signs, rendered to textures (spec §11: crisp, flat, big type). */
+:root {
+    --ink: #1F2633;
+    --paper: #F7F1E3;
+    --screen-bg: #F4F6FA;
+    --video: #9A5CF0;
+    --mail: #3C6FD8;
+    --messages: #3C8DF0;
+    --spark: #F04B5A;
+    --lock-bg: #2B3550;
+    --low: #EC4F4F;
+}
+
+.phone {
+    background-color: var(--screen-bg);
+    padding: 10px 12px;
+    -unity-font-style: normal;
+    color: var(--ink);
+}
+
+.status {
+    flex-direction: row;
+    justify-content: space-between;
+    height: 26px;
+    align-items: center;
+}
+.status-clock { font-size: 18px; -unity-font-style: bold; color: var(--ink); }
+.status-dnd { font-size: 14px; color: #6B5FD0; -unity-font-style: bold; }
+.status-battery { font-size: 18px; -unity-font-style: bold; color: var(--ink); }
+.status-battery.low { color: var(--low); }
+
+.app-header {
+    height: 52px;
+    margin: 6px -12px 10px -12px;
+    padding-left: 14px;
+    justify-content: center;
+    background-color: var(--messages);
+}
+.app-header-label { font-size: 26px; -unity-font-style: bold; color: #FFFFFF; }
+
+.body { flex-grow: 1; }
+.line { font-size: 21px; white-space: normal; margin-bottom: 8px; color: var(--ink); }
+.line-bold { font-size: 28px; -unity-font-style: bold; white-space: normal; margin-bottom: 10px; color: var(--ink); }
+
+.bubble {
+    font-size: 20px;
+    white-space: normal;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    max-width: 82%;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    border-bottom-left-radius: 14px;
+    border-bottom-right-radius: 14px;
+}
+.bubble-theirs { background-color: #E3E7EF; color: var(--ink); align-self: flex-start; }
+.bubble-mine { background-color: var(--messages); color: #FFFFFF; align-self: flex-end; }
+
+/* Per-app colors: every fictional app has a clear color (spec §5.1). */
+.app-video { background-color: #17141F; }
+.app-video .app-header { background-color: var(--video); }
+.app-video .line, .app-video .line-bold, .app-video .status-clock, .app-video .status-battery { color: #F4F0FF; }
+.app-mail .app-header { background-color: var(--mail); }
+.app-spark .app-header { background-color: var(--spark); }
+.app-spark .bubble-mine { background-color: var(--spark); }
+.app-notificationcenter { background-color: #3A4256; }
+.app-notificationcenter .app-header { background-color: #2B3142; }
+.app-notificationcenter .status-clock, .app-notificationcenter .status-battery { color: #FFFFFF; }
+
+.app-lock { background-color: var(--lock-bg); }
+.app-lock .status-clock, .app-lock .status-battery { color: #FFFFFF; }
+.lock-clock {
+    font-size: 72px;
+    -unity-font-style: bold;
+    color: #FFFFFF;
+    -unity-text-align: middle-center;
+    margin-top: 40px;
+}
+
+.banner {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    top: 210px;
+    padding: 12px;
+    background-color: rgba(247, 247, 250, 0.96);
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+.banner.banner-center { top: 110px; }
+.banner-title { font-size: 18px; -unity-font-style: bold; color: #50586A; margin-bottom: 4px; }
+.banner-body { font-size: 20px; white-space: normal; color: var(--ink); }
+
+.popup {
+    position: absolute;
+    left: 24px;
+    right: 24px;
+    top: 330px;
+    padding: 14px;
+    background-color: #FFFFFF;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    border-bottom-left-radius: 14px;
+    border-bottom-right-radius: 14px;
+}
+.popup-label { font-size: 19px; -unity-font-style: bold; white-space: normal; color: var(--low); -unity-text-align: middle-center; }
+
+.dark {
+    position: absolute;
+    left: 0; right: 0; top: 0; bottom: 0;
+    background-color: #000000;
+}
+
+/* Signs and paper */
+.sign { background-color: var(--paper); padding: 18px; }
+.sign-title { font-size: 34px; -unity-font-style: bold; color: var(--ink); margin-bottom: 14px; white-space: normal; }
+.sign-line { font-size: 24px; color: var(--ink); margin-bottom: 6px; white-space: normal; }
